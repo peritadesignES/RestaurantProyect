@@ -40,3 +40,23 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 
+//BANNER HOME
+
+
+const banner = document.querySelector('.home__banner');
+const backgroundFood =  document.querySelector('.background__food');
+const infoItems = document.querySelector('.background__info_items');
+
+banner.addEventListener('click', () => {
+    banner.classList.add('oculto');
+    backgroundFood.classList.add('activo');
+});
+
+const btnVolver = document.getElementById('btnVolver');
+btnVolver.addEventListener('click', () => {
+    backgroundFood.classList.remove('activo');
+    banner.classList.remove('oculto');
+});
+
+
+
